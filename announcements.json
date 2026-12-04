@@ -190,23 +190,13 @@
       "dismissable": true
     },
     {
-      "id": "ai-demo-night-sf-2026",
-      "title": "![Event](assets/trophy.svg) AI Demo Night",
-      "body": "**AI Demo Night** at **AWS Builder Loft, San Francisco** on **December 4, 2026**: live product showcases from founders and AI builders, plus networking. Register now.",
+      "id": "prototype-to-production-discord-workshop-2026",
+      "title": "![Build](assets/code-brackets.svg) Workshop: Prototype to Production, Live on Discord",
+      "body": "A hands-on **online workshop** on the RocketRide Discord stage on **December 10 at 7:00 PM PT**: take an AI agent from prototype to a production deployment on RocketRide Cloud, all from your IDE. Register to join.",
       "priority": "info",
-      "valid_from": "2026-08-15T00:00:00Z",
-      "valid_until": "2026-12-05T06:59:59Z",
-      "link": "https://luma.com/dwl3gurk",
-      "dismissable": true
-    },
-    {
-      "id": "agentic-ai-hackathon-2-sf-2026",
-      "title": "![Hackathon](assets/trophy.svg) Agentic AI Hackathon 2.0",
-      "body": "8-hour **Agentic AI** hackathon at **AWS Builder Loft, San Francisco** on **December 15, 2026**. Build with expert mentorship, compete for prizes, and demo to industry leaders.",
-      "priority": "info",
-      "valid_from": "2026-11-01T00:00:00Z",
-      "valid_until": "2026-12-16T07:59:59Z",
-      "link": "https://luma.com/12545fxr",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "valid_until": "2026-12-11T07:59:59Z",
+      "link": "https://luma.com/x0vsnldz",
       "dismissable": true
     },
     {
@@ -267,30 +257,12 @@
       "dismissable": true
     },
     {
-      "id": "demo-quickstart-first-pipeline-2026",
-      "title": "![Watch](assets/video.svg) Demo: Build and Deploy Your First AI Pipeline",
-      "body": "A full **quickstart** for building and deploying your first AI pipeline on RocketRide Cloud. Watch the walkthrough.",
-      "priority": "info",
-      "valid_from": "2026-07-30T00:00:00Z",
-      "link": "https://www.youtube.com/watch?v=bpoNvb8oOxY",
-      "dismissable": true
-    },
-    {
       "id": "demo-ai-support-bot-2026",
       "title": "![Watch](assets/video.svg) Demo: AI Support Bot From Your Docs",
       "body": "**Mithilesh** builds a RAG support bot on RocketRide Cloud that answers from your own docs and ships to a live, shareable endpoint. Watch the build.",
       "priority": "info",
       "valid_from": "2026-07-17T00:00:00Z",
       "link": "https://www.youtube.com/watch?v=vaV7_isrA7Y",
-      "dismissable": true
-    },
-    {
-      "id": "demo-meeting-intelligence-staging-2026",
-      "title": "![Watch](assets/video.svg) Demo: Build an App and Deploy It to Staging",
-      "body": "Go from a fresh install to a live **Meeting Intelligence** app on staging: drop in transcripts, get action items back, and chat with them as a knowledge base. Watch the walkthrough.",
-      "priority": "info",
-      "valid_from": "2026-12-04T00:00:00Z",
-      "link": "https://www.youtube.com/watch?v=IFPQmniW8OA",
       "dismissable": true
     },
     {
