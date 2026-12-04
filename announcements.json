@@ -2,20 +2,11 @@
   "schema_version": 1,
   "announcements": [
     {
-      "id": "rocketride-cloud-live-2026",
+      "id": "rocketride-cloud-meta-harness-2026",
       "title": "![RocketRide](assets/rocketride.svg) RocketRide Cloud is Live",
-      "body": "Offload the heavy lifting of production AI with **RocketRide Cloud**: shared pipelines, no-hassle infra, and a fraction of the cost on our patent-pending model server. Sign up to start building.",
+      "body": "RocketRide is an **AI meta-harness** with an enterprise-grade runtime built on C++, for companies and pro-builders building durable AI at production scale. Sign up for **RocketRide Cloud** and start building with no infra to manage.",
       "priority": "info",
       "valid_from": "2026-06-22T00:00:00Z",
-      "link": "https://cloud.rocketride.ai/",
-      "dismissable": true
-    },
-    {
-      "id": "rocketride-cloud-starter-plan-2026",
-      "title": "![RocketRide](assets/rocketride.svg) Introducing the RocketRide Cloud Starter Plan, From $5/mo",
-      "body": "The new **Starter plan** puts RocketRide Cloud at **$5/month** with 500 tokens included, then $0.03/token as you scale. Design in VS Code, hit deploy, and run your pipeline on a live, API-callable endpoint.",
-      "priority": "info",
-      "valid_from": "2026-07-17T00:00:00Z",
       "link": "https://cloud.rocketride.ai/",
       "dismissable": true
     },
@@ -199,23 +190,13 @@
       "dismissable": true
     },
     {
-      "id": "ai-demo-night-sf-2026",
-      "title": "![Event](assets/trophy.svg) AI Demo Night",
-      "body": "**AI Demo Night** at **AWS Builder Loft, San Francisco** on **December 4, 2026**: live product showcases from founders and AI builders, plus networking. Register now.",
+      "id": "prototype-to-production-discord-workshop-2026",
+      "title": "![Build](assets/code-brackets.svg) Workshop: Prototype to Production, Live on Discord",
+      "body": "A hands-on **online workshop** on the RocketRide Discord stage on **December 10 at 7:00 PM PT**: take an AI agent from prototype to a production deployment on RocketRide Cloud, all from your IDE. Register to join.",
       "priority": "info",
-      "valid_from": "2026-08-15T00:00:00Z",
-      "valid_until": "2026-12-05T06:59:59Z",
-      "link": "https://luma.com/dwl3gurk",
-      "dismissable": true
-    },
-    {
-      "id": "agentic-ai-hackathon-2-sf-2026",
-      "title": "![Hackathon](assets/trophy.svg) Agentic AI Hackathon 2.0",
-      "body": "8-hour **Agentic AI** hackathon at **AWS Builder Loft, San Francisco** on **December 15, 2026**. Build with expert mentorship, compete for prizes, and demo to industry leaders.",
-      "priority": "info",
-      "valid_from": "2026-11-01T00:00:00Z",
-      "valid_until": "2026-12-16T07:59:59Z",
-      "link": "https://luma.com/12545fxr",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "valid_until": "2026-12-11T07:59:59Z",
+      "link": "https://luma.com/x0vsnldz",
       "dismissable": true
     },
     {
@@ -276,21 +257,48 @@
       "dismissable": true
     },
     {
-      "id": "demo-quickstart-first-pipeline-2026",
-      "title": "![Watch](assets/video.svg) Demo: Build and Deploy Your First AI Pipeline",
-      "body": "A full **quickstart** for building and deploying your first AI pipeline on RocketRide Cloud. Watch the walkthrough.",
-      "priority": "info",
-      "valid_from": "2026-07-30T00:00:00Z",
-      "link": "https://www.youtube.com/watch?v=bpoNvb8oOxY",
-      "dismissable": true
-    },
-    {
       "id": "demo-ai-support-bot-2026",
       "title": "![Watch](assets/video.svg) Demo: AI Support Bot From Your Docs",
       "body": "**Mithilesh** builds a RAG support bot on RocketRide Cloud that answers from your own docs and ships to a live, shareable endpoint. Watch the build.",
       "priority": "info",
       "valid_from": "2026-07-17T00:00:00Z",
       "link": "https://www.youtube.com/watch?v=vaV7_isrA7Y",
+      "dismissable": true
+    },
+    {
+      "id": "demo-lovable-ai-pipeline-2026",
+      "title": "![Watch](assets/video.svg) Demo: Lovable Builds the App, RocketRide Runs the AI",
+      "body": "Lovable builds a full-stack app in four minutes, then RocketRide adds the real AI behind it: a contract pipeline that parses, chunks, embeds, retrieves, and runs a multi-step agent. Watch the build.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=FdREPE4qhCU",
+      "dismissable": true
+    },
+    {
+      "id": "builder-session-dvr-2026",
+      "title": "![Watch](assets/video.svg) Builder Session: A DVR for AI Pipelines",
+      "body": "**Rod Christensen** shows how to replay, pause, and step through any pipeline run, plus one-click deploys with staging, production, and instant rollback. Watch the session.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=M_MXCZjD98c",
+      "dismissable": true
+    },
+    {
+      "id": "video-rocketride-vs-n8n-2026",
+      "title": "![Watch](assets/video.svg) RocketRide vs n8n: Different Layers",
+      "body": "**n8n** connects the SaaS apps your business runs on, while RocketRide is the AI pipeline runtime, with each pipeline a version-controlled JSON file in your repo. See why most teams want both.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=RMZHuR0OI5Y",
+      "dismissable": true
+    },
+    {
+      "id": "short-models-commodity-meta-harness-2026",
+      "title": "![Watch](assets/video.svg) Are AI Models Becoming a Commodity?",
+      "body": "**Joe Maionchi** on why models keep converging and the real edge is now the harness around them, and where RocketRide's **meta-harness** fits. A 30-second watch.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/shorts/sLKr7oEtsWs",
       "dismissable": true
     }
   ]
