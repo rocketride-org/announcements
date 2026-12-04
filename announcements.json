@@ -319,6 +319,15 @@
       "valid_from": "2026-12-04T00:00:00Z",
       "link": "https://www.youtube.com/watch?v=RMZHuR0OI5Y",
       "dismissable": true
+    },
+    {
+      "id": "short-models-commodity-meta-harness-2026",
+      "title": "![Watch](assets/video.svg) Are AI Models Becoming a Commodity?",
+      "body": "**Joe Maionchi** on why models keep converging and the real edge is now the harness around them, and where RocketRide's **meta-harness** fits. A 30-second watch.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/shorts/sLKr7oEtsWs",
+      "dismissable": true
     }
   ]
 }
