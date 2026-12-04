@@ -283,6 +283,33 @@
       "valid_from": "2026-07-17T00:00:00Z",
       "link": "https://www.youtube.com/watch?v=vaV7_isrA7Y",
       "dismissable": true
+    },
+    {
+      "id": "demo-meeting-intelligence-staging-2026",
+      "title": "![Watch](assets/video.svg) Demo: Build an App and Deploy It to Staging",
+      "body": "Go from a fresh install to a live **Meeting Intelligence** app on staging: drop in transcripts, get action items back, and chat with them as a knowledge base. Watch the walkthrough.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=IFPQmniW8OA",
+      "dismissable": true
+    },
+    {
+      "id": "demo-lovable-ai-pipeline-2026",
+      "title": "![Watch](assets/video.svg) Demo: Lovable Builds the App, RocketRide Runs the AI",
+      "body": "Lovable builds a full-stack app in four minutes, then RocketRide adds the real AI behind it: a contract pipeline that parses, chunks, embeds, retrieves, and runs a multi-step agent. Watch the build.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=FdREPE4qhCU",
+      "dismissable": true
+    },
+    {
+      "id": "builder-session-dvr-2026",
+      "title": "![Watch](assets/video.svg) Builder Session: A DVR for AI Pipelines",
+      "body": "**Rod Christensen** shows how to replay, pause, and step through any pipeline run, plus one-click deploys with staging, production, and instant rollback. Watch the session.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=M_MXCZjD98c",
+      "dismissable": true
     }
   ]
 }
