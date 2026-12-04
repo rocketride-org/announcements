@@ -310,6 +310,15 @@
       "valid_from": "2026-12-04T00:00:00Z",
       "link": "https://www.youtube.com/watch?v=M_MXCZjD98c",
       "dismissable": true
+    },
+    {
+      "id": "video-rocketride-vs-n8n-2026",
+      "title": "![Watch](assets/video.svg) RocketRide vs n8n: Different Layers",
+      "body": "**n8n** connects the SaaS apps your business runs on, while RocketRide is the AI pipeline runtime, with each pipeline a version-controlled JSON file in your repo. See why most teams want both.",
+      "priority": "info",
+      "valid_from": "2026-12-04T00:00:00Z",
+      "link": "https://www.youtube.com/watch?v=RMZHuR0OI5Y",
+      "dismissable": true
     }
   ]
 }
